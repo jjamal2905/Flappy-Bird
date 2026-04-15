@@ -1,0 +1,12 @@
+Library/
+Temp/
+Obj/
+Build/
+Logs/
+UserSettings/
+
+*.apk
+*.aab
+*.so
+*.dll
+*.dylib
